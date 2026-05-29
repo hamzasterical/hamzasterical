@@ -1,0 +1,82 @@
+.portfolio-root {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text-body);
+  font-family: var(--sans);
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.section-home,
+.section-projects,
+.section-about,
+.section-contacts {
+  margin-bottom: 3rem;
+}
+
+.accent {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.cta {
+  background: none;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 1.1rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 4px;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s, color 0.2s;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.cta:hover {
+  background: var(--accent-bg);
+  color: var(--text-primary);
+}
+
+h1, h2, h3, h4 {
+  font-family: inherit;
+  font-weight: bold;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+ul, li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 900px) {
+  .portfolio-root {
+    flex-direction: column;
+  }
+  .main-content {
+    padding: 0;
+  }
+  main {
+    padding: 1rem;
+  }
+}

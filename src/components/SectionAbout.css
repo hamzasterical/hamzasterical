@@ -1,0 +1,98 @@
+.section-about h2 {
+  color: var(--text-body);
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.about-content {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.skills-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.skill-name {
+  flex: 0 0 180px;
+  font-size: 0.85rem;
+  color: var(--text-body);
+}
+
+.skill-bar-track {
+  flex: 1;
+  height: 8px;
+  background: var(--bg-card);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+}
+
+.skill-level {
+  flex: 0 0 35px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: right;
+  font-family: var(--mono);
+}
+
+.about-avatar {
+  flex-shrink: 0;
+}
+
+.avatar-frame {
+  width: 180px;
+  height: 180px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+}
+
+.avatar-placeholder svg {
+  opacity: 0.5;
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .about-content {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+  .avatar-frame {
+    width: 140px;
+    height: 140px;
+  }
+  .skill-name {
+    flex: 0 0 120px;
+    font-size: 0.8rem;
+  }
+}
